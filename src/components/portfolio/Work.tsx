@@ -12,11 +12,11 @@ const projects = [
   },
   {
     n: "02",
-    title: "NurseFlow — Smart Healthcare Roster & AI Clinical Training",
-    tag: "React 18 · Node.js · Prisma · Socket.IO · Gemma AI",
-    desc: "Enterprise-grade healthcare platform featuring smart roster scheduling, real-time Socket.IO emergency alerts, shift swaps, and a Gemma AI clinical communication training simulator.",
+    title: "The TaxMan's Capital — Premier CA & ACCA Career Ecosystem",
+    tag: "React 18 · Node.js · Express · MongoDB · RBAC · Vite",
+    desc: "All-in-one CA/ACCA career & job placement ecosystem featuring enterprise multi-tier RBAC (Admin/Moderator/Student), Big 4 induction board, inquiry tracking, and an 89.3% code-split bundle optimization.",
     year: "2026",
-    href: "https://github.com/Sagheer1122/Arbisoft-GDG-Hackathon",
+    href: "https://the-tex-man-s-capital.vercel.app/",
   },
   {
     n: "03",
@@ -28,6 +28,14 @@ const projects = [
   },
   {
     n: "04",
+    title: "NurseFlow — Smart Healthcare Roster & AI Clinical Training",
+    tag: "React 18 · Node.js · Prisma · Socket.IO · Gemma AI",
+    desc: "Enterprise-grade healthcare platform featuring smart roster scheduling, real-time Socket.IO emergency alerts, shift swaps, and a Gemma AI clinical communication training simulator.",
+    year: "2026",
+    href: "https://github.com/Sagheer1122/Arbisoft-GDG-Hackathon",
+  },
+  {
+    n: "05",
     title: "RAAHI • راہگیر — Sunset Mountain Chill Radio",
     tag: "Next.js 15 · TypeScript · Tailwind · Framer Motion · YouTube API",
     desc: "Atmospheric chill ambient radio & focus web application featuring a floating music player, interactive YouTube streaming, canvas mountain particles, and auto-rotating Urdu wisdom cards.",
@@ -35,7 +43,7 @@ const projects = [
     href: "https://raahii-xi.vercel.app/",
   },
   {
-    n: "05",
+    n: "06",
     title: "Meeting to Action Notes",
     tag: "React 19 · Vite · OpenAI · Netlify",
     desc: "A premium web application that converts raw meeting transcripts into structured summaries, action items, key decisions, risks, and a polished follow-up email draft.",
@@ -43,7 +51,7 @@ const projects = [
     href: "https://meeting-notes-rosy.vercel.app/",
   },
   {
-    n: "06",
+    n: "07",
     title: "FlowState Pro",
     tag: "React · Tailwind · Gemini AI · Vite",
     desc: "A premium task manager and focus dashboard built with React (Vite), featuring relative due-dates tracking, custom Pomodoro focus timers, dynamic glassmorphism stats, responsive bottom navigation for mobile, and a real-world Google Gemini 1.5 Flash AI Copilot integration.",
@@ -51,7 +59,7 @@ const projects = [
     href: "https://flows-state-pro.vercel.app/",
   },
   {
-    n: "07",
+    n: "08",
     title: "Gamico Hub",
     tag: "React · Tailwind · SEO · Dark Mode",
     desc: "A modern website for a game development studio dedicated to crafting immersive, high-quality mobile gaming experiences. Features smooth navigation, search engine optimization (SEO), and a premium dark mode layout.",
@@ -59,20 +67,12 @@ const projects = [
     href: "https://www.gamicohub.com/",
   },
   {
-    n: "08",
+    n: "09",
     title: "HavenHotels — Hotel Management System",
     tag: "React · Rails · PostgreSQL · Tailwind",
     desc: "Full-stack hotel management & room booking platform. React frontend for browsing/filtering, Rails REST APIs for rooms, bookings & auth, PostgreSQL with real-time availability tracking.",
     year: "2025",
     href: "https://hotel-management-webapp-lovat.vercel.app",
-  },
-  {
-    n: "09",
-    title: "The TaxMan's Capital",
-    tag: "HTML5 · CSS3 · JavaScript · Responsive",
-    desc: "A static web platform designed to help accounting and finance students in Pakistan find articleships, study resources, and expert career guidance. Currently in active development.",
-    year: "Active",
-    href: "https://github.com/Sagheer1122/The-TexMan-s-Capital",
   },
   {
     n: "10",
