@@ -20,11 +20,11 @@ const projects = [
   },
   {
     n: "03",
-    title: "AURA BOTANICA — Luxury E-Commerce Platform",
-    tag: "Next.js 14 · React 18 · TypeScript · Tailwind · Zustand",
-    desc: "Production quiet-luxury organic e-commerce application featuring dynamic bottle sizing & pricing, interactive before/after transformation slider, hair consultation quiz, and multi-step checkout.",
+    title: "WASEER Herbal Hair Oil — Full-Stack E-Commerce Platform",
+    tag: "Next.js 14 · MongoDB Atlas · TypeScript · Tailwind · Zustand",
+    desc: "Full-stack serverless Unani haircare e-commerce platform featuring instant Next.js 14 SSR, 1-click WhatsApp ordering, interactive consultation quiz & transformation slider, and a secure admin portal.",
     year: "2026",
-    href: "https://aura-botanica-xi.vercel.app/",
+    href: "https://www.waseerdawakhana.com/",
   },
   {
     n: "04",

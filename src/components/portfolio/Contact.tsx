@@ -4,6 +4,7 @@ import { useState, useRef } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 import emailjs from "@emailjs/browser";
+import { WhatsAppIcon } from "@/components/portfolio/FloatingSocials";
 
 // EmailJS configuration — replace these with your actual IDs from https://emailjs.com
 const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID || "YOUR_SERVICE_ID";
@@ -192,6 +193,14 @@ export const Footer = () => (
         className="hover:text-primary transition-colors"
       >
         <Instagram className="w-5 h-5" />
+      </a>
+      <a
+        href="https://wa.me/923244493817"
+        target="_blank" rel="noreferrer"
+        aria-label="WhatsApp"
+        className="hover:text-[#25D366] transition-colors"
+      >
+        <WhatsAppIcon className="w-5 h-5" />
       </a>
       <a
         href="https://www.facebook.com/share/1DVTEBVTrG/?mibextid=wwXIfr"

@@ -9,11 +9,13 @@ import { CVCallout } from "@/components/portfolio/CVCallout";
 import { Contact, Footer } from "@/components/portfolio/Contact";
 import { ScrollProgress } from "@/components/portfolio/ScrollProgress";
 import { CursorGlow } from "@/components/portfolio/CursorGlow";
+import { FloatingSocials } from "@/components/portfolio/FloatingSocials";
 
 const Index = () => (
   <main className="grain min-h-screen bg-background text-foreground">
     <ScrollProgress />
     <CursorGlow />
+    <FloatingSocials />
     <Nav />
     <Hero />
     <Marquee />
