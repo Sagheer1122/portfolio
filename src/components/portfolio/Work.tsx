@@ -274,7 +274,7 @@ const Carousel3D = ({ items }: { items: ProjectItem[] }) => {
                 zIndex: zIndex,
                 transformStyle: "preserve-3d",
               }}
-              className={`absolute w-[86%] xs:w-[84%] sm:w-[500px] md:w-[600px] lg:w-[660px] h-[355px] sm:h-[420px] md:h-[475px] rounded-2xl sm:rounded-3xl border border-border bg-card p-3.5 sm:p-5 md:p-6 shadow-2xl flex flex-col justify-between transition-colors duration-300 cursor-pointer will-change-transform transform-gpu ${
+              className={`absolute w-[86%] xs:w-[84%] sm:w-[500px] md:w-[600px] lg:w-[660px] h-[355px] sm:h-[420px] md:h-[475px] rounded-2xl sm:rounded-3xl border border-border bg-card p-3.5 sm:p-5 md:p-6 shadow-2xl flex flex-col justify-between cursor-pointer will-change-transform transform-gpu ${
                 isCenter
                   ? "border-primary/50 shadow-glow"
                   : "hover:opacity-75 hover:border-border/90"

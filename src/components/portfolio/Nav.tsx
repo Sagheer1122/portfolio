@@ -27,7 +27,7 @@ export const Nav = () => {
       initial={{ y: -40, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-background/80 border-b border-border/60 transition-colors duration-300"
+      className="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-background/80 border-b border-border/60"
     >
       <nav className="container flex items-center justify-between py-3 sm:py-4">
         <a href="#top" className="font-display text-lg sm:text-xl font-black tracking-tight">
