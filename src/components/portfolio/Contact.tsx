@@ -203,23 +203,17 @@ const ContactForm = () => {
 
           {/* Message Field */}
           <div>
-            <div className="flex items-center justify-between mb-2">
-              <label className="block font-mono text-xs uppercase tracking-wider text-muted-foreground">
-                Your Message
-              </label>
-              <span className="font-mono text-[10px] text-muted-foreground">
-                Detail your goals or questions
-              </span>
-            </div>
+            <label className="block font-mono text-xs uppercase tracking-wider text-muted-foreground mb-2">
+              Your Message
+            </label>
             <div className="relative">
               <MessageSquare className="w-4 h-4 text-muted-foreground absolute left-4 top-4 pointer-events-none" />
               <textarea
                 required
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
-                placeholder="Tell me about your project, timeline, budget, or ideas…"
                 rows={5}
-                className="w-full bg-secondary/50 border border-border rounded-xl pl-11 pr-4 py-3.5 text-sm text-foreground placeholder:text-muted-foreground/60 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all resize-none leading-relaxed"
+                className="w-full bg-secondary/50 border border-border rounded-xl pl-11 pr-4 py-3.5 text-sm text-foreground focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all resize-none leading-relaxed"
               />
             </div>
           </div>
