@@ -11,7 +11,7 @@ const groups = [
   },
   {
     label: "Databases & ORM",
-    items: ["MongoDB", "PostgreSQL", "Prisma ORM", "SQLite", "Schema Design"],
+    items: ["MySQL", "MongoDB", "PostgreSQL", "Prisma ORM", "Schema Design"],
   },
   {
     label: "Tooling & Other",

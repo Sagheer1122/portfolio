@@ -24,13 +24,13 @@ const projects = [
   },
   {
     n: "02",
-    title: "The TaxMan's Capital — Premier CA & ACCA Ecosystem",
-    tag: "React 18 · Node.js · Express · MongoDB · RBAC · Vite",
-    desc: "All-in-one CA/ACCA career & job placement ecosystem featuring enterprise multi-tier RBAC (Admin/Moderator/Student), Big 4 induction board, inquiry tracking, and an 89.3% code-split bundle optimization.",
+    title: "The TaxMan’s Capital – Career & Education Ecosystem",
+    tag: "React 18 · Vite · Node.js · Express · MySQL · JWT",
+    desc: "A production-grade platform featuring a multi-tier job & induction board (Big 4 & corporate placements), authenticated career mentorship & query system, academic library, and executive RBAC control center.",
     year: "2026",
-    category: "Enterprise Platform",
+    category: "EdTech & Career Ecosystem",
     gradient: "from-amber-600/20 via-orange-500/10 to-transparent",
-    href: "https://the-tex-man-s-capital.vercel.app/",
+    href: "http://thetaxmanscapital.com/",
   },
   {
     n: "03",
@@ -84,16 +84,26 @@ const projects = [
   },
   {
     n: "08",
-    title: "Gamico Hub",
-    tag: "React · Tailwind · SEO · Dark Mode",
-    desc: "A modern website for a game development studio dedicated to crafting immersive, high-quality mobile gaming experiences. Features smooth navigation, search engine optimization (SEO), and a premium dark mode layout.",
+    title: "Gamico Tech – Game Studio Web Platform",
+    tag: "React 18 · Vite 5 · GSAP 3 · React Router · CSS",
+    desc: "A modern React 18 SPA built for a mobile game studio, featuring Apple-inspired GSAP micro-animations, glassmorphic styling, dark/light themes, and SEO optimization via React Helmet.",
     year: "2026",
-    category: "Gaming Studio",
+    category: "React Studio SPA",
     gradient: "from-fuchsia-600/20 via-pink-500/10 to-transparent",
-    href: "https://www.gamicohub.com/",
+    href: "https://www.gamicotech.com/",
   },
   {
     n: "09",
+    title: "Gamico Hub – Game Studio Web Portal",
+    tag: "HTML5 · CSS3 · JS (ES6+) · GSAP · Vite",
+    desc: "An Apple-inspired web portal for a mobile gaming studio featuring glassmorphism, fluid GSAP scroll interactions, dark/light theme switching, and game showcase layouts.",
+    year: "2026",
+    category: "Gaming Studio",
+    gradient: "from-violet-600/20 via-fuchsia-500/10 to-transparent",
+    href: "https://www.gamicohub.com/",
+  },
+  {
+    n: "10",
     title: "HavenHotels — Hotel Management System",
     tag: "React · Rails · PostgreSQL · Tailwind",
     desc: "Full-stack hotel management & room booking platform. React frontend for browsing/filtering, Rails REST APIs for rooms, bookings & auth, PostgreSQL with real-time availability tracking.",
@@ -103,7 +113,7 @@ const projects = [
     href: "https://hotel-management-webapp-lovat.vercel.app",
   },
   {
-    n: "10",
+    n: "11",
     title: "Alpha Blog",
     tag: "Ruby on Rails · Bootstrap · SCSS",
     desc: "A modern and dynamic blogging platform built with Ruby on Rails, Bootstrap, and SCSS, combining robust functionality and clean aesthetics to create a seamless writing and reading experience.",
@@ -113,7 +123,7 @@ const projects = [
     href: "https://github.com/Sagheer1122/Alpha-Blog-",
   },
   {
-    n: "11",
+    n: "12",
     title: "School Management System (SMS)",
     tag: "Ruby on Rails · Bootstrap · MVC",
     desc: "A full-stack school management application built with Ruby on Rails, featuring role-specific dashboards (Admin/Student) to efficiently manage student profiles and academic records.",
@@ -123,7 +133,7 @@ const projects = [
     href: "https://github.com/Sagheer1122/Student-Management-System",
   },
   {
-    n: "12",
+    n: "13",
     title: "Sidcup Family Golf",
     tag: "HTML5 · CSS3 · JavaScript · GSAP",
     desc: "A high-performance, modern, and fully responsive landing page clone of the Sidcup Family Golf facility, optimized for visual excellence, smooth scroll animations, and fluid behaviors.",
@@ -133,7 +143,7 @@ const projects = [
     href: "https://sidcup-family-golf-silk.vercel.app/",
   },
   {
-    n: "13",
+    n: "14",
     title: "Password Generator",
     tag: "JavaScript · Bootstrap 5 · CSS3",
     desc: "Secure password generator with customizable length, uppercase, lowercase, numbers and symbols. Includes validation and copy-to-clipboard. Fully responsive UI.",
@@ -143,7 +153,7 @@ const projects = [
     href: "https://password-generator-73zf.vercel.app",
   },
   {
-    n: "14",
+    n: "15",
     title: "Hit The Number — Browser Game",
     tag: "JavaScript · HTML5 · CSS3",
     desc: "Interactive number-guessing game with random generation, score tracking, real-time feedback and a responsive UI for smooth gameplay across screen sizes.",
@@ -153,7 +163,7 @@ const projects = [
     href: "https://hit-the-number.vercel.app",
   },
   {
-    n: "15",
+    n: "16",
     title: "DeltaLabs — Enterprise Web Apps",
     tag: "Rails · React · MVC",
     desc: "Internship work on enterprise apps: CRUD features, validations, MVC best practices, performance & UI/UX optimization within an Agile workflow.",
@@ -397,7 +407,7 @@ const Carousel3D = ({ items }: { items: ProjectItem[] }) => {
         {/* Slide Counter Info */}
         <div className="font-mono text-xs text-muted-foreground flex items-center gap-2">
           <span className="text-primary font-bold">
-            0{active + 1}
+            {active + 1 < 10 ? `0${active + 1}` : active + 1}
           </span>
           <span className="text-border">/</span>
           <span>{items.length < 10 ? `0${items.length}` : items.length}</span>
