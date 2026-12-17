@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { k: "1.5+", v: "Years Experience" },
+  { k: "1+", v: "Year Experience" },
   { k: "5 mo", v: "DeltaLabs Internship" },
   { k: "MERN & Rails", v: "Core Stacks" },
-  { k: "Final Year", v: "Computer Science" },
+  { k: "BSCS Complete", v: "Computer Science · 2026" },
 ];
 
 export const About = () => (
@@ -36,7 +36,7 @@ export const About = () => (
           I'm <span className="text-foreground font-semibold">Sagheer Ahmad</span>, a full-stack developer specializing in the{" "}
           <span className="text-foreground font-medium">MERN stack</span> (MongoDB, Express, React, Node.js) and{" "}
           <span className="text-foreground font-medium">Ruby on Rails</span>, with{" "}
-          <span className="text-foreground font-medium">PostgreSQL</span> for database work. Currently finishing my final year in Computer Science, I've spent the past 1.5+ years building real-world web applications — from full backend systems with authentication and API integration to complete end-to-end products.
+          <span className="text-foreground font-medium">PostgreSQL</span> for database work. I completed my BSCS at Minhaj University Lahore (graduated 2026, degree issuance pending), and I've spent the past 1+ year building real-world web applications — from full backend systems with authentication and API integration to complete end-to-end products.
         </p>
         <p>
           I completed a <span className="text-foreground font-medium">5-month internship at Deltalabs</span>, where I worked with Ruby on Rails and React.js on real client-facing features — backend logic, database work, and frontend integration.

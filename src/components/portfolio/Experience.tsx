@@ -12,8 +12,8 @@ const items = [
     role: "BS in Computer Science (BSCS)",
     org: "Minhaj University Lahore",
     place: "Lahore, Pakistan",
-    range: "Dec 2022 — Dec 2026 · CGPA: 3.24 / 4.0",
-    body: "Final-year (8th Semester) Computer Science student. Relevant coursework: Web Technologies, Object-Oriented Programming (OOP), Data Structures & Algorithms, C++, and Database Systems.",
+    range: "Dec 2022 — Dec 2026 · CGPA: 3.14 / 4.0",
+    body: "BSCS complete — graduated 2026, degree issuance pending. Relevant coursework: Web Technologies, Object-Oriented Programming (OOP), Data Structures & Algorithms, C++, and Database Systems.",
   },
   {
     role: "Certifications & Training",

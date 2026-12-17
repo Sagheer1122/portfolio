@@ -254,7 +254,7 @@ export const Contact = () => (
     <div className="container">
       <div className="mb-8 sm:mb-10 md:mb-14">
         <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground mb-3 sm:mb-4">
-          (05) — Contact & Collaboration
+          (06) — Contact & Collaboration
         </p>
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
@@ -299,7 +299,7 @@ export const Contact = () => (
 
             {/* LinkedIn Card */}
             <a
-              href="https://www.linkedin.com/in/sagheer-ahmad-96a833250"
+              href="https://www.linkedin.com/in/sagheer-ahmad-dev"
               target="_blank"
               rel="noreferrer"
               className="group flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-card border border-border hover:border-primary/60 transition-all hover:translate-x-1 shadow-sm overflow-hidden"
@@ -399,7 +399,7 @@ export const Footer = () => (
     <p>© {new Date().getFullYear()} Sagheer Ahmad</p>
     <div className="flex items-center gap-5">
       <a
-        href="https://www.linkedin.com/in/sagheer-ahmad-96a833250"
+        href="https://www.linkedin.com/in/sagheer-ahmad-dev"
         target="_blank"
         rel="noreferrer"
         aria-label="LinkedIn"

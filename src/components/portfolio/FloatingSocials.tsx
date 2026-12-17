@@ -30,7 +30,7 @@ const socialLinks = [
   {
     name: "LinkedIn",
     icon: Linkedin,
-    href: "https://www.linkedin.com/in/sagheer-ahmad-96a833250",
+    href: "https://www.linkedin.com/in/sagheer-ahmad-dev",
     color: "hover:text-[#0a66c2]",
   },
   {

@@ -14,6 +14,36 @@ import {
 const projects = [
   {
     n: "01",
+    title: "The TaxMan’s Capital – CA & Finance Career Portal",
+    tag: "React · Node.js · Express · MySQL · Google Gemini AI",
+    desc: "A live CA & finance career portal for Pakistan with job listings, firm inductions, and 3 Gemini AI tools: Study Tutor, ATS Resume Optimizer, and Mock Interview.",
+    year: "2026",
+    category: "EdTech & Career Ecosystem",
+    gradient: "from-amber-600/20 via-orange-500/10 to-transparent",
+    href: "https://thetaxmanscapital.com",
+  },
+  {
+    n: "02",
+    title: "WASEER Dawa Khana — Herbal Hair Oil Online Store",
+    tag: "Next.js 14 · MongoDB Atlas · TypeScript · Tailwind · Zustand",
+    desc: "Live online store for herbal hair oil with a product catalogue, cash-on-delivery (COD) ordering, and 1-click WhatsApp checkout, plus a secure admin portal.",
+    year: "2026",
+    category: "E-Commerce",
+    gradient: "from-emerald-600/20 via-teal-500/10 to-transparent",
+    href: "https://waseerdawakhana.com",
+  },
+  {
+    n: "03",
+    title: "Falah e Ummah Foundation — Charity Website",
+    tag: "Next.js · MySQL · Prisma · Cloudinary",
+    desc: "Live charity website built for Falah e Ummah Foundation with donation campaigns, Quick Donate via Bank Alfalah / Raast, and 6 welfare programs.",
+    year: "2026",
+    category: "Charity & Donations",
+    gradient: "from-teal-600/20 via-emerald-500/10 to-transparent",
+    href: "https://falaheummah.org.pk",
+  },
+  {
+    n: "04",
     title: "CampusConnect",
     tag: "MongoDB · Express · React · Node.js · WebSockets",
     desc: "A collaborative student networking platform built on the MERN stack featuring real-time group study rooms, academic forums, interactive feeds, and peer resource sharing.",
@@ -23,27 +53,7 @@ const projects = [
     href: "https://campus-connect-kappa-liart.vercel.app/",
   },
   {
-    n: "02",
-    title: "The TaxMan’s Capital – Career & Education Ecosystem",
-    tag: "React 18 · Vite · Node.js · Express · MySQL · JWT",
-    desc: "A production-grade platform featuring a multi-tier job & induction board (Big 4 & corporate placements), authenticated career mentorship & query system, academic library, and executive RBAC control center.",
-    year: "2026",
-    category: "EdTech & Career Ecosystem",
-    gradient: "from-amber-600/20 via-orange-500/10 to-transparent",
-    href: "http://thetaxmanscapital.com/",
-  },
-  {
-    n: "03",
-    title: "WASEER Herbal Hair Oil — E-Commerce Platform",
-    tag: "Next.js 14 · MongoDB Atlas · TypeScript · Tailwind · Zustand",
-    desc: "Full-stack serverless Unani haircare e-commerce platform featuring instant Next.js 14 SSR, 1-click WhatsApp ordering, interactive consultation quiz & transformation slider, and a secure admin portal.",
-    year: "2026",
-    category: "E-Commerce",
-    gradient: "from-emerald-600/20 via-teal-500/10 to-transparent",
-    href: "https://www.waseerdawakhana.com/",
-  },
-  {
-    n: "04",
+    n: "05",
     title: "NurseFlow — Smart Healthcare Roster & AI Clinical Training",
     tag: "React 18 · Node.js · Prisma · Socket.IO · Gemma AI",
     desc: "Enterprise-grade healthcare platform featuring smart roster scheduling, real-time Socket.IO emergency alerts, shift swaps, and a Gemma AI clinical communication training simulator.",
@@ -53,7 +63,7 @@ const projects = [
     href: "https://github.com/Sagheer1122/Arbisoft-GDG-Hackathon",
   },
   {
-    n: "05",
+    n: "06",
     title: "RAAHI • راہگیر — Sunset Mountain Chill Radio",
     tag: "Next.js 15 · TypeScript · Tailwind · Framer Motion · YouTube API",
     desc: "Atmospheric chill ambient radio & focus web application featuring a floating music player, interactive YouTube streaming, canvas mountain particles, and auto-rotating Urdu wisdom cards.",
@@ -63,7 +73,7 @@ const projects = [
     href: "https://raahii-xi.vercel.app/",
   },
   {
-    n: "06",
+    n: "07",
     title: "Meeting to Action Notes",
     tag: "React 19 · Vite · OpenAI · Netlify",
     desc: "A premium web application that converts raw meeting transcripts into structured summaries, action items, key decisions, risks, and a polished follow-up email draft.",
@@ -73,7 +83,7 @@ const projects = [
     href: "https://meeting-notes-rosy.vercel.app/",
   },
   {
-    n: "07",
+    n: "08",
     title: "FlowState Pro",
     tag: "React · Tailwind · Gemini AI · Vite",
     desc: "A premium task manager and focus dashboard built with React (Vite), featuring relative due-dates tracking, custom Pomodoro focus timers, dynamic glassmorphism stats, responsive bottom navigation for mobile, and a real-world Google Gemini 1.5 Flash AI Copilot integration.",
@@ -83,7 +93,7 @@ const projects = [
     href: "https://flows-state-pro.vercel.app/",
   },
   {
-    n: "08",
+    n: "09",
     title: "Gamico Tech – Game Studio Web Platform",
     tag: "React 18 · Vite 5 · GSAP 3 · React Router · CSS",
     desc: "A modern React 18 SPA built for a mobile game studio, featuring Apple-inspired GSAP micro-animations, glassmorphic styling, dark/light themes, and SEO optimization via React Helmet.",
@@ -93,7 +103,7 @@ const projects = [
     href: "https://www.gamicotech.com/",
   },
   {
-    n: "09",
+    n: "10",
     title: "Gamico Hub – Game Studio Web Portal",
     tag: "HTML5 · CSS3 · JS (ES6+) · GSAP · Vite",
     desc: "An Apple-inspired web portal for a mobile gaming studio featuring glassmorphism, fluid GSAP scroll interactions, dark/light theme switching, and game showcase layouts.",
@@ -103,7 +113,7 @@ const projects = [
     href: "https://www.gamicohub.com/",
   },
   {
-    n: "10",
+    n: "11",
     title: "HavenHotels — Hotel Management System",
     tag: "React · Rails · PostgreSQL · Tailwind",
     desc: "Full-stack hotel management & room booking platform. React frontend for browsing/filtering, Rails REST APIs for rooms, bookings & auth, PostgreSQL with real-time availability tracking.",
@@ -113,7 +123,7 @@ const projects = [
     href: "https://hotel-management-webapp-lovat.vercel.app",
   },
   {
-    n: "11",
+    n: "12",
     title: "Alpha Blog",
     tag: "Ruby on Rails · Bootstrap · SCSS",
     desc: "A modern and dynamic blogging platform built with Ruby on Rails, Bootstrap, and SCSS, combining robust functionality and clean aesthetics to create a seamless writing and reading experience.",
@@ -123,7 +133,7 @@ const projects = [
     href: "https://github.com/Sagheer1122/Alpha-Blog-",
   },
   {
-    n: "12",
+    n: "13",
     title: "School Management System (SMS)",
     tag: "Ruby on Rails · Bootstrap · MVC",
     desc: "A full-stack school management application built with Ruby on Rails, featuring role-specific dashboards (Admin/Student) to efficiently manage student profiles and academic records.",
@@ -133,7 +143,7 @@ const projects = [
     href: "https://github.com/Sagheer1122/Student-Management-System",
   },
   {
-    n: "13",
+    n: "14",
     title: "Sidcup Family Golf",
     tag: "HTML5 · CSS3 · JavaScript · GSAP",
     desc: "A high-performance, modern, and fully responsive landing page clone of the Sidcup Family Golf facility, optimized for visual excellence, smooth scroll animations, and fluid behaviors.",
@@ -143,7 +153,7 @@ const projects = [
     href: "https://sidcup-family-golf-silk.vercel.app/",
   },
   {
-    n: "14",
+    n: "15",
     title: "Password Generator",
     tag: "JavaScript · Bootstrap 5 · CSS3",
     desc: "Secure password generator with customizable length, uppercase, lowercase, numbers and symbols. Includes validation and copy-to-clipboard. Fully responsive UI.",
@@ -153,7 +163,7 @@ const projects = [
     href: "https://password-generator-73zf.vercel.app",
   },
   {
-    n: "15",
+    n: "16",
     title: "Hit The Number — Browser Game",
     tag: "JavaScript · HTML5 · CSS3",
     desc: "Interactive number-guessing game with random generation, score tracking, real-time feedback and a responsive UI for smooth gameplay across screen sizes.",
@@ -163,7 +173,7 @@ const projects = [
     href: "https://hit-the-number.vercel.app",
   },
   {
-    n: "16",
+    n: "17",
     title: "DeltaLabs — Enterprise Web Apps",
     tag: "Rails · React · MVC",
     desc: "Internship work on enterprise apps: CRUD features, validations, MVC best practices, performance & UI/UX optimization within an Agile workflow.",
