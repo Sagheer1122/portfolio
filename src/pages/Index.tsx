@@ -5,6 +5,7 @@ import { About } from "@/components/portfolio/About";
 import { Work } from "@/components/portfolio/Work";
 import { Skills } from "@/components/portfolio/Skills";
 import { Experience } from "@/components/portfolio/Experience";
+import { Testimonials } from "@/components/portfolio/Testimonials";
 import { CVCallout } from "@/components/portfolio/CVCallout";
 import { Contact, Footer } from "@/components/portfolio/Contact";
 import { ScrollProgress } from "@/components/portfolio/ScrollProgress";
@@ -23,6 +24,7 @@ const Index = () => (
     <Work />
     <Skills />
     <Experience />
+    <Testimonials />
     <CVCallout />
     <Contact />
     <Footer />
